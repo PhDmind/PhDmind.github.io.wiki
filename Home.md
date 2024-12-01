@@ -1,0 +1,1 @@
+[go to blog](https://phdmind.github.io/)
